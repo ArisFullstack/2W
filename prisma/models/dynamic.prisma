@@ -1,0 +1,8 @@
+model Dynamic {
+  id        String   @id @default(auto()) @map("_id") @db.ObjectId
+  data      Json
+  type      String
+  domain    String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

@@ -1,0 +1,9 @@
+model Notifications {
+  id        String   @id @default(auto()) @map("_id") @db.ObjectId
+  hidden    Boolean  @default(false)
+  title     String?
+  message   String?
+  domain    String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

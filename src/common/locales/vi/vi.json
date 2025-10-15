@@ -1,0 +1,255 @@
+{
+  "LOCALES": {
+    "LANGUAGE": "Language",
+    "vi": "Vietnamese",
+    "en": "English"
+  },
+  "THEME": {
+    "_": "Theme",
+    "DARK": "Dark",
+    "LIGHT": "Light",
+    "DEVICE": "Device"
+  },
+  "COMPONENTS": {
+    "LAYOUT": {
+      "ADMIN": {
+        "HEADER": {
+          "AVATAR": {
+            "ACCOUNT": "Account",
+            "LOGOUT": "Logout",
+            "WORKSPACE": "Workspace"
+          }
+        }
+      }
+    },
+    "BUTTON": {
+      "ARE_YOU_SURE": "Are you sure?",
+      "CANCEL": "Cancel",
+      "OK": "OK",
+      "CREATE": "Create",
+      "UPDATE": "Update"
+    },
+    "CHART": {
+      "LAST_30_DAYS": "Last 30 days",
+      "LAST_7_DAYS": "Last 7 days",
+      "LAST_3_MONTHS": "Last 3 months"
+    },
+    "FORM": {
+      "FIELD": {
+        "_": "Field",
+        "SLUG": "Slug",
+        "FULL_NAME": "Full Name",
+        "PATH": "Path",
+        "DOMAIN": "Domain",
+        "NAME": "Name",
+        "EMAIL": "Email",
+        "PHONE": "Phone",
+        "PASSWORD": "Password",
+        "CONFIRM_PASSWORD": "Confirm Password",
+        "TYPE": "Type",
+        "ROLE": "Role",
+        "MESSAGE": "Message",
+        "HIDDEN": "Hidden",
+        "BLOCK": "Block",
+        "COURSE": "Course",
+        "GROUP": "Group",
+        "CATEGORY": "Category",
+        "SALE": "Sale",
+        "PRICE": "Price",
+        "STATUS": "Status",
+        "TITLE": "Title",
+        "DESCRIPTION": "Description",
+        "CREATED_AT": "Created At",
+        "UPDATED_AT": "Updated At",
+        "ACTIVE": "Active",
+        "INACTIVE": "Inactive",
+        "VIEW": "View",
+        "ORDER_ID": "Order ID",
+        "INVOICE": "Invoice"
+      },
+      "ERROR": {
+        "NO_EMPTY": "{field} is required",
+        "BOOLEAN": "{field} must be a boolean",
+        "STRING": "{field} must be a string",
+        "NUMBER": "{field} must be a number",
+        "LENGTH": "{field} must be {length} characters",
+        "MIN": "{field} must be at least {min} characters",
+        "MAX": "{field} must be at most {max} characters",
+        "EMAIL": "Email is invalid",
+        "SAME": "{field} and {field2} must be the same"
+      },
+      "PLACEHOLDER": {
+        "FIELD": "Please enter {field}",
+        "SELECT": "Please select {field}",
+        "2_FIELD": "Please enter {field} or {field2}"
+      }
+    },
+    "TABLE": {
+      "PAGE": "Page",
+      "SHOW": "Show",
+      "EDIT": "Action",
+      "SEARCH": "Search...",
+      "HIDE_SHOW": "Hide/Show",
+      "DELETE": "Delete",
+      "SHOW_PAGE": "Page <edit>{page}</edit> of <edit>{total}</edit>",
+      "SHOW_INFO": "Showing <edit>{data}</edit> of <edit>{total}</edit> results",
+      "SHOW_COUNT": "Total <edit>{count}</edit> results"
+    },
+    "NOTIFICATIONS": {
+      "_": "Notifications",
+      "MARK_ALL_AS_READ": "Mark all as read",
+      "ADMIN": {
+        "COURSE": {
+          "ACTIVATE": "Your course {course} has been activated for {name}",
+          "ADD": "Your course {course} has been added",
+          "EDIT": "Your course {course} has been edited",
+          "DELETE": "Your course {course} has been deleted"
+        },
+        "USER": {
+          "BLOCK": "Account {email} has been blocked",
+          "ROLE": "Account {email} has been changed to {role}",
+          "ADD": "Account {email} has been added",
+          "EDIT": "Account {email} has been edited",
+          "DELETE": "Account {email} has been deleted"
+        },
+        "ORDER": {
+          "ORDER": "{name} has just placed an order {id}",
+          "PURCHASED": "{name} has just purchased {course}"
+        }
+      }
+    },
+    "SIDE_BAR": {
+      "WORKSPACE": "Workspace",
+      "MENU": {
+        "DASHBOARD": "Dashboard",
+        "USER": "User",
+        "CONTACT": "Contact"
+      }
+    }
+  },
+  "PAGES": {
+    "PRODUCTS": {
+      "_": "Product",
+      "API": "Api Products",
+      "FIELDS": {
+        "_": "Fields",
+        "FIELD": "Field",
+        "TEXT": "Text",
+        "NUMBER": "Number",
+        "BOOLEAN": "Boolean",
+        "SELECT": "Select",
+        "FILES": "Files"
+      },
+      "ACTION": {
+        "ADD": "Add Product",
+        "EDIT": "Edit Fields",
+        "SEE": "See Product",
+        "DELETE": "Delete Product"
+      }
+    },
+    "NOTIFICATIONS": {
+      "TITLE": "Title",
+      "CONTENT": "Content",
+      "TYPE": "Type",
+      "HIDDEN": "Hidden",
+      "CREATED_AT": "Created At",
+      "UPDATED_AT": "Updated At",
+      "ACTION": {
+        "ADD": "Add Notification",
+        "EDIT": "Edit Notification",
+        "DELETE": "Delete Notification"
+      }
+    },
+    "AUTH": {
+      "OR": "OR",
+      "LOGIN": "Login",
+      "FORGOT_PASSWORD": "Forgot password?",
+      "DONT_HAVE_ACCOUNT": "Don't have an account?",
+      "REGISTER": "Register",
+      "FORGOT": "Forgot password",
+      "RESET_PASSWORD": "Reset password",
+      "FIND_ACCOUNT_EMAIL": "Please enter email to search account"
+    },
+    "ADMIN": {
+      "DASHBOARD": {
+        "REVENUE": {
+          "_": "Revenue",
+          "TOTAL": "Total Revenue",
+          "DAILY": "Daily Revenue",
+          "WEEKLY": "Weekly Revenue"
+        },
+        "ORDERS": {
+          "_": "Orders",
+          "UNPAID": "Unpaid Orders",
+          "PAID": "Paid Orders",
+          "TOTAL": "Total Orders",
+          "WEEKLY": "Weekly Orders"
+        },
+        "USERS": {
+          "_": "Users",
+          "TOTAL": "Total Users",
+          "WEEKLY": "Weekly Users"
+        },
+        "WEBSITE_TRAFFIC": {
+          "_": "Website Traffic",
+          "VISITS": "Visits",
+          "TOTAL": "Total Website Traffic",
+          "WEEKLY": "Weekly Traffic",
+          "DESCRIPTION": "About the last 3 months"
+        },
+        "DAY_OF_WEEK": {
+          "MONDAY": "Monday",
+          "TUESDAY": "Tuesday",
+          "WEDNESDAY": "Wednesday",
+          "THURSDAY": "Thursday",
+          "FRIDAY": "Friday",
+          "SATURDAY": "Saturday",
+          "SUNDAY": "Sunday"
+        }
+      }
+    },
+    "COURSES": {
+      "ACTION": {
+        "ADD_COURSE": "Add Course",
+        "ADD_CATEGORY": "Add Category",
+        "EDIT_VIDEO": "Edit Video",
+        "EDIT": "Edit Course",
+        "DELETE": "Delete Course"
+      }
+    },
+    "ORDERS": {
+      "PAID": "Paid",
+      "UNPAID": "Unpaid",
+      "INFOR": "Order Information"
+    },
+    "PAGES": {
+      "ACTION": {
+        "ADD": "Add Page",
+        "ADD_GROUP": "Add Group",
+        "EDIT": "Edit Page",
+        "EDIT_INFO": "Edit Info",
+        "COPY": "Copy Page",
+        "DELETE": "Delete Page",
+        "SEE": "See Page"
+      }
+    }
+  },
+  "API": {
+    "ERROR": {
+      "GLOBAL": {
+        "INVALID_JSON_FORMAT": "Invalid JSON format",
+        "INTERNAL_SERVER_ERROR": "Internal server error",
+        "VALIDATION_ERROR": "Validation error",
+        "INVALID_CREDENTIALS": "Invalid credentials",
+        "CONFIRM_EMAIL": "Please confirm your email address",
+        "INCORRECT_PASSWORD": "Incorrect password",
+        "USER_NOT_FOUND": "User not found",
+        "UNAUTHORIZED": "Unauthorized",
+        "FORBIDDEN": "Forbidden",
+        "NOT_FOUND": "Not found"
+      },
+      "EXISTED": "{field} already exists",
+      "NOT_FOUND": "{name} not found"
+    }
+  }
+}

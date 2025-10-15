@@ -1,0 +1,23 @@
+model CategoryProducts {
+    id        String     @id @default(auto()) @map("_id") @db.ObjectId
+    name      String
+    path      String?
+    products  Products[]
+    createdAt DateTime   @default(now())
+    updatedAt DateTime   @updatedAt
+}
+
+model Products {
+    id          String            @id @default(auto()) @map("_id") @db.ObjectId
+    name        String
+    description String?
+    path        String?           @unique
+    category    CategoryProducts? @relation(fields: [categoryId], references: [id])
+    categoryId  String?           @db.ObjectId
+    price       String
+    image       String?
+    status      Boolean           @default(true)
+    domain      String?
+    createdAt   DateTime          @default(now())
+    updatedAt   DateTime          @updatedAt
+}
